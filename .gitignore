@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+fraudTrain.csv
+fraudTest.csv
+train_sample.csv
+train_fraud_events.csv
+drift_report.csv
+data/app.db
+data/uploads/
+.venv/
